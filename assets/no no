@@ -1,0 +1,13 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content=width=device
+<title> Casey belajar html dan CSS </title>
+</head>
+<body>
+<h1 style="color:aqua">Casey document</h1>
+<h3 style="color:crimson;"> Hii....semua disini adalah website saya</h3>
+<img src="./assets/Verstappen" width="400px">
+</body>
+</html>
